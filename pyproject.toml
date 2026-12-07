@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netpulse-cli"
+version = "1.0.0"
+description = "Lightweight CLI for checking TCP reachability, DNS resolution, and TLS certificate expiration."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name" }
+]
+keywords = ["networking", "cli", "dns", "ssl", "monitoring", "sysadmin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
